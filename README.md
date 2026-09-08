@@ -119,7 +119,7 @@ Delivered international projects across **Oman, UAE, and India**, focusing on **
 ## 🏢 Professional Experience
 
 **Project Engineer – NB Sense (Mumbai / Oman)**  
-*Aug 2024 – Sep 2025*  
+*Aug 2024 – Dec 2025*  
 - Led **AI Innovation Lab initiatives** for international schools and colleges.  
 - Built **IoT & Industry 4.0 automation systems** using Raspberry Pi + sensors.  
 - Integrated **real-time AI monitoring** and **cloud dashboards** for sustainability.  
